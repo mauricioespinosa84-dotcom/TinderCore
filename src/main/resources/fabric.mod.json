@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "tindercore",
+  "version": "${version}",
+  "name": "TinderCore",
+  "description": "Core API for Tinder minigames system",
+  "authors": ["zHolyWhite"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/tindercore/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "white.tindercore.TinderCore"
+    ],
+    "client": [
+      "white.tindercore.client.TinderCoreClient"
+    ]
+  },
+  "mixins": [
+    "tindercore.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "~${minecraft_version}"
+  }
+}

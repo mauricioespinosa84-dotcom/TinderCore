@@ -1,0 +1,50 @@
+/tab info Player453
+/tab show
+/tab hide
+/tab mode extended
+/tab test hola 10
+/tab hide
+/tab show
+/tab mode extended
+/tab show
+/tab test 1 hola
+/tab test 1 1
+/tab add pla
+/tab add Player661ç
+/tab add Player661
+/tab add Player661 0
+/tab mode extended
+/tab show
+/tab add Player756
+/tab add Player756 0
+/tab test hola 0
+/tab reset
+/tab mode extended
+/tab add Player10
+/tab add Player10 0
+/tab test a 10
+/tab add @s 0
+/tab reset
+/tab show
+/tab test a 20
+/tab add @s 10
+/tab test a 15
+/tab add @s 10
+/tab sync
+/tab hide
+/tab show
+/tab sync
+/tab test 3 15
+/tab test 1 15
+/tab test 10 15
+/tab test 28 15
+/tab test 19 15
+/tab test 119 15
+/tab test 29 15
+/tab test 38 15
+/tab test 29 15
+/tab add @s 10
+/particle minecraft:crit 7.05 -60.00 -6.33
+/particle minecraft:crit 7.05 -60.00 -6.33 6.48 -60.00 -7.01
+/particle minecraft:crit 7.05 -60.00 -6.33 6.48 -60.00 -7.01 11111
+/particle minecraft:crit 7.05 -60.00 -6.33 6.48 -60.00 -7.01 11111 111
