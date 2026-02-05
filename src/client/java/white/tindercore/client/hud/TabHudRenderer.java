@@ -26,6 +26,9 @@ public class TabHudRenderer {
     private static final int MAX_ENTRIES = 12;
     private static final int BASE_ROW_GAP = 4;
     private static final int HUD_MARGIN = 10;
+    private static final int BASE_HEAD_SIZE = 16;
+    private static final float HEAD_SCALE = 1.15f;
+    private static final int HEAD_SIZE = Math.round(BASE_HEAD_SIZE * HEAD_SCALE);
 
     public static void register() {
         HudRenderCallback.EVENT.register(TabHudRenderer::render);
@@ -94,19 +97,21 @@ public class TabHudRenderer {
             context.fill(0, 0, EXTENDED_TEX_WIDTH, EXTENDED_TEX_HEIGHT, overlayColor);
         }
 
-        int headY = (EXTENDED_TEX_HEIGHT / 2) - 8;
-        renderPlayerHead(context, client, stats.getUuid(), 8, headY, 16);
+        int headX = 8;
+        int headY = (EXTENDED_TEX_HEIGHT - HEAD_SIZE) / 2;
+        renderPlayerHead(context, client, stats.getUuid(), headX, headY, HEAD_SIZE);
 
         String rankText = String.valueOf(index + 1);
         context.getMatrices().push();
-        context.getMatrices().translate(24, headY - 2, 0);
+        context.getMatrices().translate(headX + HEAD_SIZE, headY - 2, 0);
         context.getMatrices().scale(1.2f, 1.2f, 1.0f);
         context.drawTextWithShadow(client.textRenderer, rankText, 0, 0, 0xFFD46C);
         context.getMatrices().pop();
 
         String name = shortenName(stats.getName(), 12);
+        int textBaseX = headX + HEAD_SIZE + 28;
         context.getMatrices().push();
-        context.getMatrices().translate(52, 8, 0);
+        context.getMatrices().translate(textBaseX, 8, 0);
         context.getMatrices().scale(1.1f, 1.1f, 1.0f);
         context.drawTextWithShadow(client.textRenderer, name, 0, 0, 0xFFFFFF);
         context.getMatrices().pop();
@@ -117,7 +122,7 @@ public class TabHudRenderer {
         context.drawTextWithShadow(client.textRenderer, pointsStr, pointsX, 8, 0xFFF7CE73);
 
         String summary = "W:" + stats.getWinHearts() + "  HP:" + stats.getLives();
-        context.drawText(client.textRenderer, summary, 52, EXTENDED_TEX_HEIGHT - 13, 0xFFD0D0D0, false);
+        context.drawText(client.textRenderer, summary, textBaseX, EXTENDED_TEX_HEIGHT - 13, 0xFFD0D0D0, false);
 
         context.getMatrices().pop();
     }

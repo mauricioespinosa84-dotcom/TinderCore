@@ -11,11 +11,11 @@ fovEffectScale:1.0
 darknessEffectScale:1.0
 glintSpeed:0.5
 glintStrength:0.75
-prioritizeChunkUpdates:0
+prioritizeChunkUpdates:1
 fullscreen:false
 gamma:0.5
 graphicsMode:1
-guiScale:2
+guiScale:3
 maxFps:120
 mipmapLevels:4
 narrator:0
