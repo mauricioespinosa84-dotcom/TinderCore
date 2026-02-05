@@ -4,7 +4,7 @@
   "version": "${version}",
   "name": "TinderCore",
   "description": "Core API for Tinder minigames system",
-  "authors": ["zHolyWhite"],
+  "authors": ["zHolyWhite , ShoutoGaming"],
   "contact": {},
   "license": "All-Rights-Reserved",
   "icon": "assets/tindercore/icon.png",
